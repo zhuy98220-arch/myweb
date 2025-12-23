@@ -1,0 +1,521 @@
+/* 基础样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'SimSun', serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f5e9;
+    background-image: url('../images/paper-texture.png');
+    background-repeat: repeat;
+}
+
+/* 头部样式 */
+header {
+    background-color: #8B4513;
+    background-image: linear-gradient(to bottom, #A0522D, #8B4513);
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+    border-bottom: 3px solid #654321;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    letter-spacing: 2px;
+}
+
+/* 导航栏样式 */
+nav {
+    background-color: #D2B48C;
+    background-image: linear-gradient(to bottom, #DEB887, #D2B48C);
+    padding: 1rem;
+    border-bottom: 2px solid #BC8F8F;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav .logo h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+nav .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+nav .nav-links li {
+    margin: 0;
+}
+
+nav .nav-links a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+nav a:hover {
+    background-color: #A0522D;
+    color: #fff;
+    border-color: #8B4513;
+}
+
+/* 主容器样式 */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* 章节样式 */
+section {
+    background-color: #fff;
+    background-image: url('../images/parchment-texture.png');
+    background-repeat: repeat;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 1px solid #E8DAB2;
+}
+
+/* 英雄区域特殊样式 - 添加顶部边距避免被导航栏遮挡 */
+.hero {
+    margin-top: 4rem; /* 为固定导航栏留出空间 */
+}
+
+/* 3D模型区域特殊样式 - 确保内容可见 */
+.3d-section {
+    margin-top: 4rem;
+}
+
+section h2 {
+    color: #8B4513;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #D2B48C;
+    font-weight: bold;
+    text-align: center;
+}
+
+section p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* 3D容器样式 */
+.three-container {
+    width: 100%;
+    height: 600px;
+    background-color: #f0e6d2;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden;
+    border: 3px solid #D2B48C;
+}
+
+/* 图片展示区样式 */
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.gallery-item {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    border: 2px solid #D2B48C;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item p {
+    padding: 0.8rem;
+    text-align: center;
+    font-weight: bold;
+    color: #8B4513;
+    margin: 0;
+}
+
+/* 按钮样式 */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #8B4513;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0.5rem;
+}
+
+.btn:hover {
+    background-color: #A0522D;
+}
+
+/* 页脚样式 */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    border-top: 3px solid #654321;
+    background-image: linear-gradient(to bottom, #444, #333);
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    /* 优化移动设备上的导航栏 */
+    nav .container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    nav .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 0.5rem;
+    }
+    
+    nav .nav-links a {
+        font-size: 1rem;
+        padding: 5px 10px;
+    }
+    
+    section {
+        padding: 1.5rem;
+        margin-top: 3rem !important; /* 确保在移动设备上内容不被遮挡 */
+    }
+    
+    section h2 {
+        font-size: 1.5rem;
+    }
+    
+    .3d-container {
+        height: 400px;
+    }
+    
+    /* 调整英雄区域和3D模型区域的边距 */
+    .hero,
+    .3d-section {
+        margin-top: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .container {
+        padding: 0 0.5rem;
+    }
+    
+    section {
+        padding: 1rem;
+    }
+    
+    .3d-container {
+        height: 300px;
+    }
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* 场景展示样式 */
+.scene-section {
+    padding: 2rem 0;
+    background-color: #f5f5f5;
+}
+
+.scenes-vertical {
+    margin-top: 2rem;
+}
+
+.scene-container {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 3rem;
+    padding: 2rem;
+}
+
+.scene-title {
+    color: #8B4513;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    text-align: center;
+    border-bottom: 2px solid #D2B48C;
+    padding-bottom: 0.8rem;
+}
+
+.scene-image {
+    margin-bottom: 1.5rem;
+}
+
+.scene-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.scene-description {
+    padding: 0 1rem;
+}
+
+.scene-description p {
+    color: #333;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* 韩熙载夜宴图全图滚动效果 */
+.night-banquet-scroll {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 2rem;
+    position: relative;
+    border: 2px solid #D2B48C;
+    border-radius: 8px;
+    background-color: #000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* 全宽展示效果 */
+.night-banquet-scroll.full-width {
+    margin-left: -1rem;
+    margin-right: -1rem;
+    width: calc(100% + 2rem);
+    border-radius: 0;
+}
+
+/* 调整hero区域的容器样式 */
+.hero .container {
+    padding-left: 0;
+    padding-right: 0;
+    max-width: none;
+}
+
+.scroll-container {
+    display: flex;
+    width: fit-content;
+    /* 初始位置从最右端开始 */
+    transform: translateX(-100%);
+    animation: scrollLeft 60s linear infinite;
+}
+
+.night-banquet-image {
+    height: 400px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* 定义滚动动画 - 从最右端开始滚动 */
+@keyframes scrollLeft {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #f0e6d2;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #8B4513;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #A0522D;
+}
+
+/* 场景总介绍 */
+.scene-intro {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* 游戏 */
+.game-section {
+    padding: 2rem 0;
+    background-color: #f9f9f9;
+}
+
+.games-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.game-module {
+    flex: 1;
+    min-width: 300px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-module:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.game-module-title {
+    color: #8B4513;
+    padding: 1.5rem;
+    margin: 0;
+    background-color: #f5f5f5;
+    border-bottom: 2px solid #D2B48C;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.game-module-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.game-module-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.game-module:hover .game-module-img {
+    transform: scale(1.05);
+}
+
+.game-module-description {
+    padding: 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-module-description p {
+    color: #333;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+    flex: 1;
+}
+
+.game-btn {
+    align-self: center;
+    padding: 0.8rem 2rem;
+    background-color: #8B4513;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.game-btn:hover {
+    background-color: #6b340c;
+}
